@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+  --color-surface: #fbf8fb;
+  --color-surface-dim: #dbd9dc;
+  --color-surface-bright: #fbf8fb;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f5f3f5;
+  --color-surface-container: #f0edf0;
+  --color-surface-container-high: #eae7ea;
+  --color-surface-container-highest: #e4e2e4;
+  --color-on-surface: #1b1b1d;
+  --color-on-surface-variant: #45464d;
+  --color-outline: #75777e;
+  --color-outline-variant: #c5c6ce;
+
+  --color-primary: #020d26;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #17233d;
+  --color-on-primary-container: #7f8aaa;
+
+  --color-secondary: #456274;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #c8e7fc;
+  --color-on-secondary-container: #4b687a;
+
+  --color-calm-teal: #525e7b;
+  
+  --spacing-gutter: 24px;
+  --spacing-container-max: 1200px;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-sans antialiased;
+  }
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(229, 225, 217, 0.5);
+}
+
+.shadow-soft {
+  box-shadow: 0 30px 60px -12px rgba(2, 13, 38, 0.04);
+}
+
